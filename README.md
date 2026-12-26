@@ -1,7 +1,7 @@
 # Development and Optimization of Physics-Informed Neural Networks for solving Partial Differential Equations
 <p align="center">
   <a href="https://arxiv.org/abs/2502.02599"> 📃 Paper</a> |  
-  <a href="batyr.sharimbaev@gmail.com"> 📭 Contact 1</a> 
+  <a href="mailto:batyr.sharimbaev@gmail.com"> 📭 Contact</a> 
 </p>
 
 
